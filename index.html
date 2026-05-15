@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nova Demo | 제품 데모 홈페이지</title>
+    <meta
+      name="description"
+      content="Nova Demo의 핵심 기능과 사용 흐름을 한눈에 보여주는 데모 홈페이지"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="brand" href="#top" aria-label="Nova Demo 홈으로 이동">
+          <span class="brand-mark">N</span>
+          <span>Nova Demo</span>
+        </a>
+        <div class="nav-links">
+          <a href="#features">기능</a>
+          <a href="#demo">데모</a>
+          <a href="#pricing">가격</a>
+        </div>
+        <a class="nav-cta" href="#contact">데모 예약</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">AI 업무 자동화 데모</p>
+          <h1>복잡한 업무 흐름을 5분 만에 보여주는 홈페이지</h1>
+          <p class="hero-description">
+            Nova Demo는 고객에게 제품의 핵심 가치를 빠르게 전달할 수 있도록
+            시나리오, 지표, 체험형 미리보기를 한 화면에 담았습니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#demo">라이브 데모 보기</a>
+            <a class="button secondary" href="#features">기능 살펴보기</a>
+          </div>
+          <dl class="hero-stats" aria-label="제품 성과 지표">
+            <div>
+              <dt>72%</dt>
+              <dd>반복 업무 감소</dd>
+            </div>
+            <div>
+              <dt>3.5x</dt>
+              <dd>온보딩 속도 향상</dd>
+            </div>
+            <div>
+              <dt>24/7</dt>
+              <dd>자동 모니터링</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-card" aria-label="제품 대시보드 미리보기">
+          <div class="card-topbar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="dashboard-header">
+            <div>
+              <p>오늘의 자동화</p>
+              <strong>18개 워크플로 실행</strong>
+            </div>
+            <span class="status-pill">정상</span>
+          </div>
+          <div class="progress-panel">
+            <span style="--height: 42%"></span>
+            <span style="--height: 58%"></span>
+            <span style="--height: 76%"></span>
+            <span style="--height: 51%"></span>
+            <span style="--height: 88%"></span>
+            <span style="--height: 67%"></span>
+          </div>
+          <ul class="task-list">
+            <li><span class="check">✓</span> 리드 분류 및 담당자 배정</li>
+            <li><span class="check">✓</span> 고객 응답 초안 생성</li>
+            <li><span class="pulse"></span> 리포트 요약 중</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="features" class="features section-shell">
+        <div class="section-heading">
+          <p class="eyebrow">핵심 기능</p>
+          <h2>데모에 필요한 내용을 간결하게 구성했습니다</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <span class="feature-icon">⚡</span>
+            <h3>즉시 이해되는 가치</h3>
+            <p>고객이 가장 궁금해하는 문제 해결 과정과 성과를 카드형 콘텐츠로 전달합니다.</p>
+          </article>
+          <article>
+            <span class="feature-icon">🧭</span>
+            <h3>명확한 사용 흐름</h3>
+            <p>도입부터 운영까지의 흐름을 단계별로 보여줘 제품 경험을 쉽게 상상하게 합니다.</p>
+          </article>
+          <article>
+            <span class="feature-icon">📈</span>
+            <h3>신뢰를 주는 지표</h3>
+            <p>성과 지표와 대시보드 미리보기로 데모 페이지의 설득력을 높였습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="demo" class="demo section-shell">
+        <div class="demo-copy">
+          <p class="eyebrow">인터랙티브 데모</p>
+          <h2>버튼을 눌러 데모 메시지를 전환해보세요</h2>
+          <p>
+            실제 제품처럼 보이는 간단한 인터랙션을 넣어 정적인 랜딩 페이지보다
+            더 생동감 있는 첫인상을 제공합니다.
+          </p>
+          <button class="button primary" id="demoButton" type="button">다음 시나리오 보기</button>
+        </div>
+        <div class="scenario-card" aria-live="polite">
+          <p class="scenario-label">현재 시나리오</p>
+          <h3 id="scenarioTitle">신규 리드 자동 분류</h3>
+          <p id="scenarioText">
+            웹사이트 문의가 들어오면 AI가 구매 의도를 분석하고 담당 영업팀에 자동으로 배정합니다.
+          </p>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing section-shell">
+        <div class="section-heading">
+          <p class="eyebrow">간단한 플랜</p>
+          <h2>데모 목적에 맞춘 명확한 가격표</h2>
+        </div>
+        <div class="pricing-card">
+          <div>
+            <p class="plan-name">Starter Demo</p>
+            <strong>무료</strong>
+            <p>프로토타입 검증과 내부 공유에 적합한 기본 홈페이지 구성입니다.</p>
+          </div>
+          <a class="button secondary" href="#contact">문의하기</a>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section-shell">
+        <p class="eyebrow">시작하기</p>
+        <h2>지금 바로 데모를 공유할 준비가 되었습니다</h2>
+        <p>팀 소개, 제품명, 실제 기능만 바꾸면 바로 사용할 수 있는 데모 홈페이지입니다.</p>
+        <a class="button primary" href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
